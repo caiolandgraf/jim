@@ -17,7 +17,7 @@ members = [
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
-repository = "https://github.com/caiocampos/jim"
+repository = "https://github.com/caiolandgraf/jim"
 
 [workspace.dependencies]
 anyhow = "1"

@@ -212,7 +212,7 @@ jobs:
             Or with Cargo:
 
             ```bash
-            cargo install --git https://github.com/caiocampos/jim --tag ${{ needs.validate.outputs.tag }} --locked jim
+            cargo install --git https://github.com/caiolandgraf/jim --tag ${{ needs.validate.outputs.tag }} --locked jim
             ```
 
             Or from a checkout:
