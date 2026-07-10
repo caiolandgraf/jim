@@ -28,7 +28,7 @@ serde_yaml = "0.9"
 thiserror = "2"
 tera = "1"
 walkdir = "2"
-which = "7"
+which = "8"
 indexmap = { version = "2", features = ["serde"] }
 heck = "0.5"
 pluralizer = "0.5"
