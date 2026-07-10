@@ -1,0 +1,13 @@
+[package]
+name = "jim-discover"
+version.workspace = true
+edition.workspace = true
+description = "Autodiscovery of project tools and stacks"
+
+[dependencies]
+jim-cache = { workspace = true }
+jim-config = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+which = { workspace = true }

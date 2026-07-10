@@ -1,0 +1,22 @@
+[package]
+name = "jim"
+version.workspace = true
+edition.workspace = true
+description = "Jim — DX CLI for productive development workflows"
+readme = "../../README.md"
+
+[[bin]]
+name = "jim"
+path = "src/main.rs"
+
+[dependencies]
+jim-core = { workspace = true }
+jim-config = { workspace = true }
+jim-discover = { workspace = true }
+jim-tasks = { workspace = true }
+jim-generate = { workspace = true }
+jim-plugin = { workspace = true }
+jim-ui = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
+indexmap = { workspace = true }

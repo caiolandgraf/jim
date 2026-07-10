@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/jim",
+    "crates/jim-core",
+    "crates/jim-config",
+    "crates/jim-discover",
+    "crates/jim-tasks",
+    "crates/jim-generate",
+    "crates/jim-template",
+    "crates/jim-plugin",
+    "crates/jim-cache",
+    "crates/jim-ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/caiocampos/jim"
+
+[workspace.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+thiserror = "2"
+tera = "1"
+walkdir = "2"
+which = "7"
+indexmap = { version = "2", features = ["serde"] }
+heck = "0.5"
+pluralizer = "0.5"
+sha2 = "0.10"
+hex = "0.4"
+dirs = "6"
+
+jim-core = { path = "crates/jim-core" }
+jim-config = { path = "crates/jim-config" }
+jim-discover = { path = "crates/jim-discover" }
+jim-tasks = { path = "crates/jim-tasks" }
+jim-generate = { path = "crates/jim-generate" }
+jim-template = { path = "crates/jim-template" }
+jim-plugin = { path = "crates/jim-plugin" }
+jim-cache = { path = "crates/jim-cache" }
+jim-ui = { path = "crates/jim-ui" }

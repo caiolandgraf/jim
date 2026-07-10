@@ -1,0 +1,58 @@
+name: jim
+generators:
+  model:
+    stub: .jim/stubs/model.stub
+    output: src/models/{{ Name | snake }}.rs
+  controller:
+    stub: .jim/stubs/controller.stub
+    output: src/controllers/{{ Name | snake }}.rs
+  repository:
+    stub: .jim/stubs/repository.stub
+    output: src/repositories/{{ Name | snake }}.rs
+  service:
+    stub: .jim/stubs/service.stub
+    output: src/services/{{ Name | snake }}.rs
+  event:
+    stub: .jim/stubs/event.stub
+    output: src/events/{{ Name | snake }}.rs
+  test:
+    stub: .jim/stubs/test.stub
+    output: tests/{{ Name | snake }}_test.rs
+  migration:
+    stub: .jim/stubs/migration.stub
+    output: migrations/{{ Name }}.sql
+  resource:
+    includes:
+      - model
+      - controller
+      - repository
+      - service
+      - test
+    files:
+      - stub: .jim/stubs/resource.stub
+        output: internal/resources/{{ Name | snake }}.go
+  aggregate:
+    stub: .jim/stubs/aggregate.stub
+    output: domain/{{ Name | snake }}/aggregate.go
+  usecase:
+    stub: .jim/stubs/usecase.stub
+    output: application/{{ Name | snake }}/usecase.go
+tasks: {}
+discovery:
+  tests: {}
+  formatting: {}
+  lint: {}
+  build: {}
+  docker:
+    enabled: null
+    command: null
+  migrations:
+    enabled: null
+    command: null
+  backend:
+    enabled: null
+    command: null
+  frontend:
+    enabled: null
+    command: null
+plugins: []

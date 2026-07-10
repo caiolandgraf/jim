@@ -1,0 +1,13 @@
+[package]
+name = "jim-template"
+version.workspace = true
+edition.workspace = true
+description = "Template engine and helpers for Jim stubs"
+
+[dependencies]
+tera = { workspace = true }
+heck = { workspace = true }
+pluralizer = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

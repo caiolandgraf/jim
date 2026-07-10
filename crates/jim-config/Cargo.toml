@@ -1,0 +1,12 @@
+[package]
+name = "jim-config"
+version.workspace = true
+edition.workspace = true
+description = "Jimfile loading, defaults, and merge"
+
+[dependencies]
+serde = { workspace = true }
+serde_yaml = { workspace = true }
+indexmap = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }

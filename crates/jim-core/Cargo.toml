@@ -1,0 +1,17 @@
+[package]
+name = "jim-core"
+version.workspace = true
+edition.workspace = true
+description = "Command registry and orchestration core"
+
+[dependencies]
+jim-config = { workspace = true }
+jim-discover = { workspace = true }
+jim-tasks = { workspace = true }
+jim-generate = { workspace = true }
+jim-plugin = { workspace = true }
+jim-cache = { workspace = true }
+indexmap = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }

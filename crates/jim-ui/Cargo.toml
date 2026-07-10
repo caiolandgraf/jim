@@ -1,0 +1,8 @@
+[package]
+name = "jim-ui"
+version.workspace = true
+edition.workspace = true
+description = "Terminal UI helpers for Jim (Rails/Artisan-style output)"
+
+[dependencies]
+owo-colors = "4"

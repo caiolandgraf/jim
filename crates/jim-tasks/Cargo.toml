@@ -1,0 +1,12 @@
+[package]
+name = "jim-tasks"
+version.workspace = true
+edition.workspace = true
+description = "Task runner for Jim recipes"
+
+[dependencies]
+jim-config = { workspace = true }
+jim-ui = { workspace = true }
+indexmap = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }

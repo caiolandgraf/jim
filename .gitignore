@@ -1,0 +1,9 @@
+/target
+.jim/cache/
+**/*.rs.bk
+.DS_Store
+src/models/
+src/controllers/
+src/repositories/
+src/services/
+src/events/
